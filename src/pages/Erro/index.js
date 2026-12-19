@@ -5,7 +5,7 @@ export default function Erro(){
         <div>
             <h1>Hum Parece que essa Página não existe</h1><br/>
             
-            <span>Você pode está procurando</span>
+            <span>Você pode está procurando:</span>
             <Link to='/'>Home</Link><br/>
             <Link to='/contato'>Contato</Link><br/>
             <Link to='/sobre'>Sobre</Link><br/>

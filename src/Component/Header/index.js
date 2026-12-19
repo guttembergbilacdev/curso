@@ -4,6 +4,7 @@ export default function Header(){
     return(
        <header>
         <h2>Header da Página</h2>
+        
         <Link to ='/contato'>Contatos</Link>
        </header>
     );

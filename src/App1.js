@@ -6,8 +6,7 @@ import Header from "./Component/Header";
 export default function App1(){
   return(
     // O parentese abre JSX que será retornado
-       <div>
-        <Routes/>
-      </div>
+       <Routes/>
+      
    );
 }

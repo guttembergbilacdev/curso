@@ -5,8 +5,8 @@ export default function Home(){
     return(
         <div>
             <h1>Bem Vindo a página Home</h1>
-            <Link to='/sobre'> Ir para Sobre</Link><br/>
-            <Link to='/contato'> Ir para Contato</Link>
+            <Link to='/sobre'>Sobre</Link><br/>
+            <Link to='/contato'> Contato</Link>
         </div>
     );
 }

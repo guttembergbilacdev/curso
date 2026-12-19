@@ -5,6 +5,7 @@ export default function Contato(){
         <div>
             <h1>Contatos</h1><br/>
             <span>email: teste@teste.com</span><br/><br/>
+            
             <Link to= '/'>Voltar para Home</Link>
         </div>
     );

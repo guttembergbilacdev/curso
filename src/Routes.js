@@ -28,13 +28,12 @@ const AppRoutes = () => {
         <BrowserRouter>
         <Header/>
         <Routes>
-        <Route path="/" element={ <Home/> } />
+        <Route path="/" element={ <Home/> }/>
         <Route path='/sobre' element={<Sobre />}/>
         <Route path= '/contato' element={<Contato />}/>
-        <Route path= 'produto/:id' element={<Produto />} />
+        <Route path= 'produto/:id' element={<Produto />}/>
 
-
-        <Route path='*' element={<Erro/>} />
+        <Route path='*' element={<Erro/>}/>
        </Routes>
              
         </BrowserRouter>
@@ -42,3 +41,4 @@ const AppRoutes = () => {
 };
 //Exporta para o App1.js poder importar
 export default AppRoutes;
+

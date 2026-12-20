@@ -1,12 +1,30 @@
 
-import Routes from "./Routes";
-import Header from "./Component/Header";
+import React from 'react';
+import { BemVindo, Container, Head, Titulo } from './Styled';
 
-//componente App1(a página que está exibida)
-export default function App1(){
-  return(
-    // O parentese abre JSX que será retornado
-       <Routes/>
-      
-   );
+
+function App1() {
+    return (
+         <Container>
+            <Head>
+                 <Titulo>Projeto Styled</Titulo>            
+            </Head>
+
+            <BemVindo cor= "0000ff" tamanho= "35px">
+               Bem Vindo ao Sistema
+            </BemVindo>
+         </Container>
+         
+      );
 }
+export default App1;
+
+/*
+<div className='container'>
+
+            <header className='header'>
+               
+               <h1 className='titulo' Projeto Styled>Bem Vindo ao Sistema</h1>
+            </header>
+         </div>
+         */
